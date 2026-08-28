@@ -1,3 +1,5 @@
+
+
 <h1 align="center">Finance UI</h1>
 
 ## Objective
@@ -24,7 +26,7 @@ $ git clone https://github.com/feMoraes0/finance-ui.git
 $ cd finance-ui
 
 # Install dependencies
-$ flutter packages get
+$ flutter pub get
 
 # Run the app
 $ flutter run
